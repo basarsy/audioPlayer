@@ -1,29 +1,28 @@
 # Java Audio Player
 
-Bu proje, Java'nın `javax.sound.sampled` kütüphanesini kullanarak `.wav` formatındaki ses dosyalarını kontrol etmenizi sağlayan basit bir konsol uygulamasıdır.
+This project is a simple console application that allows you to control `.wav` format audio files using Java's `javax.sound.sampled` library.
 
-## 🚀 Özellikler
+## 🚀 Features
 
-Uygulama çalıştırıldığında aşağıdaki komutlar kullanılabilir:
-* **P (Play):** Sesi oynatır.
-* **S (Stop):** Sesi duraklatır.
-* **R (Reset):** Ses pozisyonunu başa sarar.
-* **Q (Quit):** Kaynağı serbest bırakır ve uygulamadan çıkar.
+The following commands are available when the application is running:
+* **P (Play):** Starts/resumes the audio.
+* **S (Stop):** Pauses the audio.
+* **R (Reset):** Rewinds the audio position to the beginning.
+* **Q (Quit):** Closes the resources and exits the application.
 
-## 🛠️ Kurulum ve Gereksinimler
+## 🛠️ Installation and Requirements
 
-1.  **Java JDK:** Bilgisayarınızda Java JDK yüklü olmalıdır.
-2.  **Dosya Yapısı:** Ses dosyanızın `src/` yolunda bulunduğundan emin olun.
-3.  **Çalıştırma:**
-    * `Main.java` dosyasını derleyin: `javac Main.java`
-    * Uygulamayı başlatın: `java Main`
+1.  **Java JDK:** Ensure that Java JDK is installed on your system.
+2.  **File Structure:** Make sure your audio file is located at the `src/` path.
+3.  **Execution:**
+    * Compile the `Main.java` file: `javac Main.java`
+    * Run the application: `java Main`
 
-## ⚠️ Hata Yönetimi
+## ⚠️ Error Handling
 
-Kod içerisinde aşağıdaki durumlar için hata yakalama mekanizmaları mevcuttur:
-* Dosyanın belirtilen yolda bulunamaması (`FileNotFoundException`).
-* Desteklenmeyen ses formatları (`UnsupportedAudioFileException`).
-* Ses hattının meşgul veya ulaşılamaz olması (`LineUnavailableException`).
-* Genel giriş/çıkış hataları (`IOException`).
+The code includes error handling mechanisms for the following scenarios:
+* File not found at the specified path (`FileNotFoundException`).
+* Unsupported audio formats (`UnsupportedAudioFileException`).
+* Audio line is busy or unavailable (`LineUnavailableException`).
+* General input/output errors (`IOException`).
 
----
